@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- *HEADER -->
+    <header class="header">
+      <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Menu</a>
+        <a href="#">Products</a>
+        <a href="#">Review</a>
+        <a href="#">Contact</a>
+        <a href="#">Blogs</a>
+      </nav>
+      <div class="buttons">
+        <button>
+          <i class="fas fa-search"></i>
+        </button>
+        <button>
+          <i class="fas fa-shopping-cart"></i>
+        </button>
+        <button id="menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <div class="search-form">
+        <input
+          type="text"
+          class="serch-input"
+          id="search-box"
+          placeholder="search here"
+        />
+        <i class="fas fa-search"></i>
+      </div>
+      <div class="cart-items-container">
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="assests/menu-1.png" alt="menu" />
+          <div class="content">
+            <h3>cart item 01</h3>
+            <div class="price">$6.99</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="assests/menu-2.png" alt="menu" />
+          <div class="content">
+            <h3>cart item 02</h3>
+            <div class="price">$8.99</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="assests/menu-3.png" alt="menu" />
+          <div class="content">
+            <h3>cart item 03</h3>
+            <div class="price">$9.99</div>
+          </div>
+        </div>
+        <div class="cart-item">
+          <i class="fas fa-times"></i>
+          <img src="assests/menu-4.png" alt="menu" />
+          <div class="content">
+            <h3>cart item 04</h3>
+            <div class="price">$10.99</div>
+          </div>
+        </div>
+        <a href="#" class="btn">Checkout Now</a>
+      </div>
+    </header>
+    <!-- *HEADER END-->
+    <!-- *HOME SECTION START -->
+    <section class="home">
+      <div class="content">
+        <h3>EXPRESS HOME DELIVERY</h3>
+        <p>
+          We deliver your orders quickly and safely right to your doorstep. Our
+          team ensures fast, reliable, and smooth delivery to your home. Sit
+          back and relax — your order is already on its way to you.
+        </p>
+        <a href="#" class="btn">Order Now</a>
+      </div>
+    </section>
+    <!-- *HOME SECTION END -->
+    <!-- *MENU SECTION START -->
+    <section class="menu">
+      <h1 class="heading">Our <span>Menu</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <img src="assests/menu-1.png" alt="menu" />
+            <span class="menu-category">PIZZA</span>
+            <h3>6 Mini Pizzas</h3>
+            <div class="price">$104.99 <span>119.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Add to Cart</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="assests/menu-2.png" alt="menu" />
+            <span class="menu-category">BURGER</span>
+            <h3>5 mini burgers</h3>
+            <div class="price">$99.99 <span>109.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Add to Cart</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="assests/menu-3.png" alt="menu" />
+            <span class="menu-category">PIZZA</span>
+            <h3>2 mixed pizzas</h3>
+            <div class="price">$78.99 <span>87.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Add to Cart</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <img src="assests/menu-4.png" alt="menu" />
+            <span class="menu-category">BURGER</span>
+            <h3>3 meatball burgers</h3>
+            <div class="price">$40.99 <span>52.99</span></div>
+          </div>
+          <div class="box-bottom">
+            <a href="#" class="btn">Add to Cart</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- *MENU SECTION END -->
+    <!-- *PRODUCTS SECTION START-->
+    <section class="products">
+      <h1 class="heading">Our <span>Products</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="box-head">
+            <span class="title">MINI BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="assests/product-1.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">$6.99</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box">
+          <div class="box-head">
+            <span class="title">MINI BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="assests/product-2.png" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">$12.99</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="box dark-bg">
+          <div class="box-head">
+            <span class="title">MINI BURGER</span>
+            <a href="#" class="name">Bacon Burger</a>
+          </div>
+          <div class="image">
+            <img src="assests/dark-product.jpg" alt="" />
+          </div>
+          <div class="box-bottom">
+            <div class="info">
+              <b class="price">$15.99</b>
+              <span class="amount">110gr / 300 Cal</span>
+            </div>
+            <div class="product-btn">
+              <a href="#">
+                <i class="fas fa-plus"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- *PRODUCTS SECTION END-->
+    <!-- *ABOUT SECTION START -->
+    <section class="about">
+      <h1 class="heading">About <span>Us</span></h1>
+      <div class="row">
+        <div class="image">
+          <img src="assests/about.jpg" alt="about" />
+        </div>
+        <div class="content">
+          <h3>What is the secret recipe of our burgers?</h3>
+          <p>
+            Our secret burger recipe begins with the basics done right: fresh,
+            high-quality ingredients. We use carefully selected beef, soft
+            daily-baked buns, and crisp vegetables that keep every bite vibrant
+            and full of flavor.
+          </p>
+          <p>
+            What truly sets our burgers apart is our unique seasoning blend.
+            It’s a mix developed over time, inspired by classic flavors but
+            perfected through countless experiments in our kitchen.
+          </p>
+          <p>
+            And finally, the heart of our recipe — our signature sauce. It’s
+            made in small batches every morning to keep the taste fresh and
+            consistent. The exact ingredients remain a closely guarded secret,
+            but the creamy, tangy balance it adds is what brings everything
+            together.
+          </p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+    </section>
+    <!-- *ABOUT SECTION END -->
+    <!-- *REVIEW SECTION START -->
+    <section class="review">
+      <h1 class="heading">customer's <span>review</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img src="assests/quote.png" alt="" />
+          <p>
+            “The burgers here are unreal! The patties were juicy, the buns were
+            soft, and that secret sauce? Absolutely addictive. I’ve tried many
+            places in town but this one instantly became my favorite. Highly
+            recommended!”
+          </p>
+          <img src="assests/foto.jpg.jpeg" alt="user" class="user" />
+          <h3>Kerim Çam</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="assests/quote.png" alt="" />
+          <p>
+            “I wasn’t expecting such quality, but wow… everything tasted so
+            fresh. The portion size was perfect, and the staff was super
+            friendly. You can really tell they care about what they’re serving.
+            Definitely coming back!”
+          </p>
+          <img
+            src="https://media.licdn.com/dms/image/v2/C4D03AQEFfwm_uS1G-w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1648669039910?e=1765411200&v=beta&t=Kx-lB2hoFjrw6AcYS4areMGSlFQjww87lX2gkN5y1oA"
+            alt="user"
+            class="user"
+          />
+          <h3>Beri Sal</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        <div class="box">
+          <img src="assests/quote.png" alt="" />
+          <p>
+            “Hands down the best burger experience I’ve had in a long time. The
+            flavors were balanced, the ingredients were top-notch, and the
+            presentation was beautiful. If you’re a burger lover, this place is
+            a must-try!”
+          </p>
+          <img src="assests/avatar-2.png" alt="user" class="user" />
+          <h3>Who Ist</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- *REVIEW SECTION END -->
+    <!-- *CONTACT SECTION START -->
+    <section class="contact">
+      <h1 class="heading">Contact <span>Us</span></h1>
+      <div class="row">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d6018.940869142231!2d28.98234765!3d41.0368404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sExplore%20Taksim%20Square%2C%20Istanbul%2C%20Turkey!5e0!3m2!1str!2str!4v1763587512015!5m2!1str!2str"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <form>
+          <h3>Get in touch</h3>
+          <div class="inputBox">
+            <i class="fas fa-user"></i>
+            <input type="text" placeholder="name" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-envelope"></i>
+            <input type="email" placeholder="email address" />
+          </div>
+          <div class="inputBox">
+            <i class="fas fa-phone"></i>
+            <input type="number" placeholder="phone number" />
+          </div>
+          <input type="submit" class="btn" value="Contact Now" />
+        </form>
+      </div>
+    </section>
+    <!-- *CONTACT SECTION END -->
+    <!-- *BLOG SECTION START -->
+    <section class="blog">
+      <h1 class="heading">our <span>blog</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <div class="image">
+            <img src="assests/blog-1.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">how to make burgers</a>
+            <span>by admin / 10th MAY, 2020</span>
+            <p>
+              Discover useful tips, delicious recipes, and inspiring stories
+              from our kitchen. We share what we love — fresh ideas, real
+              experiences, and tasty moments.
+            </p>
+            <a href="#" class="btn">read more</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="assests/blog-2.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">how to make burgers</a>
+            <span>by admin / 5th JUNE, 2022</span>
+            <p>
+              Explore quick reads, simple tips, and inspiring thoughts. Short,
+              smart, and full of flavor — just the way you like it.
+            </p>
+            <a href="#" class="btn">read more</a>
+          </div>
+        </div>
+        <div class="box">
+          <div class="image">
+            <img src="assests/blog-3.jpg" alt="blog" />
+          </div>
+          <div class="content">
+            <a href="#" class="title">how to make burgers</a>
+            <span>by admin / 24th OCTOBER, 2020</span>
+            <p>
+              Stay updated with the latest trends, helpful insights, and
+              behind-the-scenes stories. Our blog brings you fresh perspectives
+              on food, lifestyle, and creativity.
+            </p>
+            <a href="#" class="btn">read more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- *BLOG SECTION END -->
+    <!-- *FOOTER SECTION START -->
+    <footer class="footer">
+      <div class="search">
+        <input type="text" class="search-input" placeholder="Search" />
+        <button class="btn btn-primary">search</button>
+      </div>
+      <div class="share">
+        <a href="#" class="fab fa-facebook"></a>
+        <a href="#" class="fab fa-twitter"></a>
+        <a href="#" class="fab fa-instagram"></a>
+        <a href="#" class="fab fa-linkedin"></a>
+        <a href="#" class="fab fa-pinterest"></a>
+      </div>
+      <div class="links">
+        <a href="#" class="active">Home</a>
+        <a href="#">About</a>
+        <a href="#">Menu</a>
+        <a href="#">Products</a>
+        <a href="#">Review</a>
+        <a href="#">Contact</a>
+        <a href="#">Blogs</a>
+      </div>
+      <div class="credit">created by <span>Berivan Salman</span></div>
+    </footer>
+  </body>
+</html>
